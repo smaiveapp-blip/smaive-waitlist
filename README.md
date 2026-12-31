@@ -1,5 +1,5 @@
 # smaive-waitlist
 
-صفحة التجربة المبكرة لتطبيق سمايف — Smaive.
+صفحة إطلاق النسخة التجريبية من تطبيق سمايف — Smaive.
 
 Live: https://smaiveapp-blip.github.io/smaive-waitlist/
